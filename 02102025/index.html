@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marquinhos</title>
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+
+    <!--bootstrap --css-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <style>
+        section {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            scroll-snap-align: start;
+        }
+
+        #home {
+            background-color: midnightblue;
+            color: white;
+        }
+
+        #servico {
+            background-color: black;
+            color: white;
+        }
+
+        #quemsomos {
+            background-color: darkred;
+            color: white;
+        }
+
+        #contato {
+            background-color: darkgoldenrod;
+            color: rgb(0, 0, 0);
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <ul class="nav nav-pills fixed-top bg-light">
+            <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#home">Primeiro ano</a>
+            </li>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button"
+                    aria-expanded="false">Funcionário</a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">lista</a></li>
+                    <li><a class="dropdown-item" href="#">atualização cadastral</a></li>
+                    <li><a class="dropdown-item" href="#">Cadastro de dependente</a></li>
+                    <li>
+                        <hr class="dropdown-divider">
+                    </li>
+                    <li><a class="dropdown-item" href="#">Contra cheque</a></li>
+                </ul>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#servico">Serviço</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#quemsomos">Quem somos</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#contato">contato</a>
+            </li>
+        </ul>
+        <section id="home">
+            <div class="container text-center">
+                <h1>BEM-VINDO AO HOME</h1>
+                <p>informações sobre a empresa</p>
+        </section>
+        <section id="lista">
+            <div class="container text-center">
+                <h1>BEM-VINDO AO LISTA</h1>
+                <p>informações sobre OS FUNCIONÁRIOS</p>
+        </section>
+        <section id="atualização">
+            <div class="container text-center">
+                <h1>BEM-VINDO AO ATUALIZAÇÃO</h1>
+                <p>informações sobre a atualizações feitas</p>
+        </section>
+        <section id="cadastrodependente">
+            <div class="container text-center">
+                <h1>BEM-VINDO AO CADASTRO DE DEPENDENTE</h1>
+                <p>informações sobre o cadastro de dependentes</p>
+        </section>
+        <section id="servico">
+            <div class="container text-center">
+                <h1>BEM-VINDO AO SERVIÇO</h1>
+                <p>informações sobre serviços empregados</p>
+        </section>
+        <section id="quemsomos">
+            <div class="container text-center">
+                <h1>BEM-VINDO AO QUEM SOMOS</h1>
+                <p>informações sobre todos nós >:)</p>
+        </section>
+        <section id="contato"></section>
+        <div class="container text-center">
+            <h1>BEM-VINDO AO CONTATO</h1>
+            <p>Nossos contatos</p>
+            </section>
+        </div>
+        <!--javaScript do Botastrap-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+            crossorigin="anonymous"></script>
